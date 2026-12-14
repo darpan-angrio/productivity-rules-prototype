@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Productivity rules prototype screens</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f6f8;
+      --card: #ffffff;
+      --text: #141414;
+      --muted: #555555;
+      --line: #e4e6ea;
+      --link: #234df0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    header, main, nav {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    header { padding-top: 32px; padding-bottom: 8px; }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    h2 { margin: 0 0 16px; font-size: 22px; }
+    p { margin: 0 0 12px; color: var(--muted); }
+    nav {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 8px;
+    }
+    nav a {
+      color: var(--link);
+      text-decoration: none;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 8px 12px;
+    }
+    section { padding: 24px 0 8px; }
+    figure {
+      margin: 0 0 24px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    figcaption {
+      padding: 12px 16px;
+      font-size: 14px;
+      color: var(--muted);
+      border-bottom: 1px solid var(--line);
+    }
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #fff;
+    }
+    footer {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 8px 20px 40px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Productivity rules prototype screens</h1>
+    <p>Admin, Manager, and Employee screens for productivity rules per team, job title, and person.</p>
+  </header>
+  <nav>
+    <a href="#admin">Admin</a>
+    <a href="#manager">Manager</a>
+    <a href="#employee">Employee</a>
+  </nav>
+  <main>
+    <section id="admin">
+      <h2>Admin</h2>
+      <figure>
+        <figcaption>1. Company list</figcaption>
+        <a href="admin/01-productivity-rules-company-list.png"><img src="admin/01-productivity-rules-company-list.png" alt="Admin company list"></a>
+      </figure>
+      <figure>
+        <figcaption>2. Freeze through a date</figcaption>
+        <a href="admin/02-productivity-rules-freeze.png"><img src="admin/02-productivity-rules-freeze.png" alt="Admin freeze through a date"></a>
+      </figure>
+      <figure>
+        <figcaption>3. Company history</figcaption>
+        <a href="admin/03-productivity-rules-company-history.png"><img src="admin/03-productivity-rules-company-history.png" alt="Admin company history"></a>
+      </figure>
+      <figure>
+        <figcaption>4. Profiles</figcaption>
+        <a href="admin/04-productivity-rules-profiles.png"><img src="admin/04-productivity-rules-profiles.png" alt="Admin profiles"></a>
+      </figure>
+      <figure>
+        <figcaption>5. Templates</figcaption>
+        <a href="admin/05-productivity-rules-templates.png"><img src="admin/05-productivity-rules-templates.png" alt="Admin templates"></a>
+      </figure>
+      <figure>
+        <figcaption>6. Team profile</figcaption>
+        <a href="admin/06-productivity-rules-team.png"><img src="admin/06-productivity-rules-team.png" alt="Admin team profile"></a>
+      </figure>
+      <figure>
+        <figcaption>7. Job title profile</figcaption>
+        <a href="admin/07-productivity-rules-job-title.png"><img src="admin/07-productivity-rules-job-title.png" alt="Admin job title profile"></a>
+      </figure>
+      <figure>
+        <figcaption>8. Person override</figcaption>
+        <a href="admin/08-productivity-rules-person.png"><img src="admin/08-productivity-rules-person.png" alt="Admin person override"></a>
+      </figure>
+      <figure>
+        <figcaption>9. When should this apply</figcaption>
+        <a href="admin/09-productivity-rules-day-choice.png"><img src="admin/09-productivity-rules-day-choice.png" alt="Admin day choice dialog"></a>
+      </figure>
+      <figure>
+        <figcaption>10. CSV import</figcaption>
+        <a href="admin/10-productivity-rules-csv.png"><img src="admin/10-productivity-rules-csv.png" alt="Admin CSV import"></a>
+      </figure>
+      <figure>
+        <figcaption>11. Check a person</figcaption>
+        <a href="admin/11-productivity-rules-explainer.png"><img src="admin/11-productivity-rules-explainer.png" alt="Admin check a person"></a>
+      </figure>
+      <figure>
+        <figcaption>12. Audit</figcaption>
+        <a href="admin/12-productivity-rules-audit.png"><img src="admin/12-productivity-rules-audit.png" alt="Admin audit"></a>
+      </figure>
+    </section>
+
+    <section id="manager">
+      <h2>Manager</h2>
+      <figure>
+        <figcaption>1. Team productivity</figcaption>
+        <a href="manager/01-productivity-rules-manager-team.png"><img src="manager/01-productivity-rules-manager-team.png" alt="Manager team productivity"></a>
+      </figure>
+      <figure>
+        <figcaption>2. Edit the team profile</figcaption>
+        <a href="manager/02-productivity-rules-manager-edit.png"><img src="manager/02-productivity-rules-manager-edit.png" alt="Manager edit team profile"></a>
+      </figure>
+      <figure>
+        <figcaption>3. Check a person</figcaption>
+        <a href="manager/03-productivity-rules-manager-explainer.png"><img src="manager/03-productivity-rules-manager-explainer.png" alt="Manager check a person"></a>
+      </figure>
+      <figure>
+        <figcaption>4. Access denied for other profiles</figcaption>
+        <a href="manager/04-productivity-rules-manager-denied.png"><img src="manager/04-productivity-rules-manager-denied.png" alt="Manager access denied"></a>
+      </figure>
+    </section>
+
+    <section id="employee">
+      <h2>Employee</h2>
+      <figure>
+        <figcaption>1. My productivity rules</figcaption>
+        <a href="employee/01-productivity-rules-my-rules.png"><img src="employee/01-productivity-rules-my-rules.png" alt="Employee my productivity rules"></a>
+      </figure>
+      <figure>
+        <figcaption>2. Ask to change</figcaption>
+        <a href="employee/02-productivity-rules-ask.png"><img src="employee/02-productivity-rules-ask.png" alt="Employee ask to change"></a>
+      </figure>
+      <figure>
+        <figcaption>3. Request sent</figcaption>
+        <a href="employee/03-productivity-rules-asked.png"><img src="employee/03-productivity-rules-asked.png" alt="Employee request sent"></a>
+      </figure>
+    </section>
+  </main>
+  <footer>Click any screen to open the full image.</footer>
+</body>
+</html>
